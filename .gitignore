@@ -1,0 +1,44 @@
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# Maven / Gradle
+target/
+build/
+*.iml
+.gradle/
+out/
+
+# Servidor de aplicação (Tomcat, Jetty, etc.)
+*.log
+*.tmp
+*.bak
+*.swp
+*.pid
+hs_err_pid*
+
+# Arquivos de deploy
+*.war
+*.ear
+*.jar
+
+# IDEs
+.idea/
+.claude/
+
+# Banco de dados MySQL (dump e configs locais)
+# *.sql está PERMITIDO para scripts de criação do projeto
+*.db
+*.mysql
+*.cnf
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Configurações locais
+.env
+*.properties.local
+*.config
